@@ -28,15 +28,6 @@ namespace Eu4ng.Manager.Data.Sample
                 SaveData();
             }
         }
-
-        /* MonoSingleton */
-
-        protected override void OnInitialize()
-        {
-            base.OnInitialize();
-
-            ++Gold;
-        }
     }
 }
 ```
